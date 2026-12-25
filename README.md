@@ -171,35 +171,28 @@ To accomplish this, the article will start by reviewing SpaceX’s largest reven
 
 ### **2.1 SpaceX Revenue and Profit Forecast Tables, 2026 to 2029**
 
-**Below are the author’s estimates of SpaceX’s revenue from 2026 to 2029, next to the revenue SpaceX reported for 2025.** There is one forecast case. Starlink Mobile is reported by SpaceX inside its Connectivity segment and is shown here under Telecom (Stock Price 2026-2029 sheet of the workbook).
+**Below are the author’s estimates of SpaceX’s revenue from 2026 to 2029, and profit from 2026 to 2029.** There is one forecast case. Starlink Mobile is reported by SpaceX inside its Connectivity segment and is shown here under Telecom (Stock Price 2026-2029 sheet of the workbook). For comparison, SpaceX reported total revenue of \$18,674M in 2025 (SpaceX IPO prospectus).
 
-| \$M | 2025 (reported) | 2026 Est. | 2027 | 2028 | 2029 |
-|---|---|---|---|---|---|
-| SI / AI revenue | 3,201 | 23,007 | 101,042 | 169,862 | 214,873 |
-| Starlink revenue, excl. Starlink Mobile | 10,755 | 17,176 | 24,317 | 33,381 | 45,304 |
-| Space launch revenue | 4,086 | 4,561 | 8,046 | 11,159 | 17,053 |
-| Telecom (Starlink Mobile) revenue | 632 | 972 | 1,409 | 2,045 | 3,147 |
-| **Total revenue** | **18,674** | **45,716** | **134,814** | **216,446** | **280,376** |
-| Growth from prior year | | 144.8% | 194.9% | 60.6% | 29.5% |
-| SI / AI share of total revenue | 17.1% | 50.3% | 74.9% | 78.5% | 76.6% |
+The table adds up the revenue of the four segments and then takes the total revenue down to net income. The operating profit before R&D and SG&A is the sum of the four segments, each explained in Sections 3 to 6. R&D and SG&A are then deducted for the company as a whole, followed by a 21% tax. Net income starts in 2027, the first year used for the P/E.
 
-SpaceX Revenue Projections: 2025 to 2029
-
-The second table takes the total revenue down to net income. The profit before R&D and SG&A is the sum of the four segments, each explained in Sections 3 to 6. R&D and SG&A are then deducted for the company as a whole, followed by a 21% tax. Net income starts in 2027, the first year used for the P/E.
-
-| \$M | 2026 Est. | 2027 | 2028 | 2029 |
+| Annual forecast (\$M), year ending Dec 31 | 2026 | 2027 | 2028 | 2029 |
 |---|---|---|---|---|
-| Total revenue | 45,716 | 134,814 | 216,446 | 280,376 |
-| Profit before R&D and SG&A | 27,291 | 80,995 | 131,591 | 172,337 |
-| Margin before R&D and SG&A | 59.7% | 60.1% | 60.8% | 61.5% |
-| Less: R&D and SG&A | 21,326 | 42,108 | 54,856 | 62,957 |
-| Operating income | 5,965 | 38,887 | 76,735 | 109,379 |
-| Operating income margin | 13.0% | 28.8% | 35.5% | 39.0% |
-| Less: tax at 21% | | 8,166 | 16,114 | 22,970 |
-| **Net income** | | **30,721** | **60,620** | **86,410** |
-| Net income growth from prior year | | | 97.3% | 42.5% |
+| Starlink Revenue | \$17,176 | \$24,317 | \$33,381 | \$45,304 |
+| Space Launch Revenue | \$4,561 | \$8,046 | \$11,159 | \$17,053 |
+| Telecom (Starlink Mobile) Revenue | \$972 | \$1,409 | \$2,045 | \$3,147 |
+| SI / AI Revenue | \$23,007 | \$101,042 | \$169,862 | \$214,873 |
+| **Total Revenue (\$M)** | **\$45,716** | **\$134,814** | **\$216,446** | **\$280,376** |
+| Yearly Growth Rate | 145% | 195% | 61% | 30% |
+| Operating Profit before R&D, SG&A (\$M) | \$27,291 | \$80,995 | \$131,591 | \$172,337 |
+| Operating Margin before R&D, SG&A | 59.7% | 60.1% | 60.8% | 61.5% |
+| Less: R&D and SG&A (\$M) | \$21,326 | \$42,108 | \$54,856 | \$62,957 |
+| **Operating Income (\$M)** | **\$5,965** | **\$38,887** | **\$76,735** | **\$109,379** |
+| Operating Income Margin | 13.0% | 28.8% | 35.5% | 39.0% |
+| Less: Tax (\$M) | | \$8,166 | \$16,114 | \$22,970 |
+| **Net Income (\$M)** | | **\$30,721** | **\$60,620** | **\$86,410** |
+| Net Income Growth (Y/Y) | | | 97% | 43% |
 
-SpaceX Profit Projections: 2026 to 2029
+SpaceX Revenue and Profit Projections: 2026 to 2029
 
 ![SpaceX annual revenue and net income forecast 2026 to 2029 from the Excel model](images/stock-price-annual-forecast.jpg)
 
@@ -225,24 +218,32 @@ For 2028, net income of \$60.6B at a P/E of 50 gives a market capitalization of 
 
 For 2029, net income of \$86.4B at a P/E of 44.4 gives a market capitalization of approximately \$3.84 trillion and an enterprise value of approximately \$3.79 trillion, which is 13.5 times 2029 revenue. On 13,717 million shares, the share price is approximately \$279.69, or 80.3% above today's price, on earnings per share of \$6.30. On this forecast, \$100,000 invested at today's price becomes approximately \$180,300.
 
-| | 2027 (today) | 2028 | 2029 |
+| Stock price, priced on the net income of: | 2027 (today) | 2028 | 2029 |
 |---|---|---|---|
-| Net income (\$M) | 30,721 | 60,620 | 86,410 |
-| P/E | 68.6x | 50.0x | 44.4x |
-| Market capitalization (\$M) | 2,107,102 | 3,031,016 | 3,836,594 |
-| Less: net cash (\$M) | 51,011 | 51,011 | 51,011 |
-| **Enterprise value (\$M)** | **2,056,091** | **2,980,005** | **3,785,583** |
-| Enterprise value / revenue | 15.3x | 13.8x | 13.5x |
-| Shares outstanding (M) | 13,581 | 13,649 | 13,717 |
-| **Share price (\$)** | **155.15** | **222.07** | **279.69** |
-| Change vs. today | 0.0% | 43.1% | 80.3% |
-| Earnings per share (\$) | 2.26 | 4.44 | 6.30 |
+| Net Income for the Year (\$M) | \$30,721 | \$60,620 | \$86,410 |
+| P/E (2027 is today's; 2028 and 2029 are inputs) | 68.6x | 50.0x | 44.4x |
+| **Market Capitalization (\$M)** | **\$2,107,102** | **\$3,031,016** | **\$3,836,594** |
+| Shares Outstanding (M) | 13,581 | 13,649 | 13,717 |
+| **Share Price (\$)** | **\$155** | **\$222** | **\$280** |
+| Change vs. Today | 0% | 43% | 80% |
+| Earnings per Share (\$) | \$2.26 | \$4.44 | \$6.30 |
+| Memo: Share Price if Today's P/E Is Held (\$) | \$155 | \$305 | \$432 |
+| Memo: Today's Share Price / That Year's Earnings (forward P/E) | 68.6x | 34.8x | 24.4x |
 
-SpaceX Enterprise Value and Share Price Based on a Price-to-Earnings Approach: 2027 to 2029
+SpaceX Share Price Based on a Price-to-Earnings Approach: 2027 to 2029
 
 ![SpaceX share price 2027 to 2029 from the Excel model](images/stock-price-share-price.jpg)
 
 Excel model, Stock Price 2026-2029 sheet: net income, P/E, market capitalization, and share price
+
+| Enterprise value, priced on the net income of: | 2027 (today) | 2028 | 2029 |
+|---|---|---|---|
+| Market Capitalization (\$M) | \$2,107,102 | \$3,031,016 | \$3,836,594 |
+| Less: Net Cash (\$M) | \$51,011 | \$51,011 | \$51,011 |
+| **Enterprise Value (\$M)** | **\$2,056,091** | **\$2,980,005** | **\$3,785,583** |
+| Enterprise Value / Revenue | 15.3x | 13.8x | 13.5x |
+
+SpaceX Enterprise Value: 2027 to 2029
 
 ![SpaceX enterprise value 2027 to 2029 from the Excel model](images/stock-price-enterprise-value.jpg)
 
@@ -250,14 +251,16 @@ Excel model, Stock Price 2026-2029 sheet: enterprise value
 
 The result depends heavily on the P/E the market pays in 2029. The table below changes only that P/E, and the 2029 share price ranges from approximately \$189 at a P/E of 30 to \$432 if today's 68.6 still holds. Again, the author does not believe that today's P/E will hold through 2029, given the inherent risks of space operations, risks associated with the CEO’s public image, the market’s limited experience valuing space-based operations companies, and the dependence of this forecast on AI compute: SI is approximately 75% of 2027 revenue in this model, a single SI customer accounted for 34.5% of all SpaceX revenue in the third quarter of 2026, and SpaceX's cloud contracts can typically be terminated by either party on 90 days' notice (SpaceX Q3 2026 Form 10-Q).
 
-| P/E applied to 2029 net income | 2029 share price (\$) | Change vs. today | \$100,000 invested today becomes (\$) |
+| Sensitivity: 2029 share price at different P/Es | 2029 Share Price (\$) | Change vs. Today | Amount Invested Becomes (\$) |
 |---|---|---|---|
-| 30.0x | 188.98 | 21.8% | 121,805 |
-| 40.0x | 251.97 | 62.4% | 162,407 |
-| 44.4x (this model) | 279.69 | 80.3% | 180,272 |
-| 50.0x | 314.97 | 103.0% | 203,009 |
-| 60.0x | 377.96 | 143.6% | 243,611 |
-| 68.6x (today's P/E) | 432.06 | 178.5% | 278,480 |
+| 30.0x | \$189 | 22% | \$121,805 |
+| 40.0x | \$252 | 62% | \$162,407 |
+| 44.4x | \$280 | 80% | \$180,272 |
+| 50.0x | \$315 | 103% | \$203,009 |
+| 60.0x | \$378 | 144% | \$243,611 |
+| 68.6x | \$432 | 178% | \$278,480 |
+
+The amount invested is \$100,000 at today's price. 44.4x is the P/E used in this model and 68.6x is today's P/E.
 
 SpaceX 2029 Share Price at Different Price-to-Earnings Multiples
 
@@ -382,16 +385,28 @@ Two smaller businesses complete the SI segment. Cursor, the AI coding company Sp
 
 The margin before R&D and SG&A is set at 60% for 2027 through 2029, a reduction from the 65% reported in the third quarter of 2026, to allow for lower prices. Total SI revenue is therefore approximately \$101.0B in 2027, \$169.9B in 2028, and \$214.9B in 2029, with a profit before R&D and SG&A of approximately \$60.6B, \$101.9B, and \$128.9B (AI SI 2025-2029 sheet of the workbook).
 
-| \$M, except where noted | 2025 (reported) | 2026 Est. | 2027 | 2028 | 2029 |
+| | 2025 | 2026 | 2027 | 2028 | 2029 |
 |---|---|---|---|---|---|
-| Nameplate compute, year end (GW) | 0.8 | 2.5 | 8.0 | 12.0 | 16.0 |
-| Compute revenue per average GW (\$B per year) | 2.5 | 19.6 | 17.6 | 15.9 | 14.3 |
-| AI compute revenue | 1,357 | 19,367 | 92,556 | 158,667 | 199,921 |
-| Cursor revenue | 0 | 1,773 | 6,526 | 9,136 | 12,791 |
-| Advertising revenue | 1,844 | 1,867 | 1,960 | 2,058 | 2,161 |
-| Total SI revenue | 3,201 | 23,007 | 101,042 | 169,862 | 214,873 |
-| Margin before R&D and SG&A | 32.0% | 63.0% | 60.0% | 60.0% | 60.0% |
-| Profit before R&D and SG&A | 1,023 | 14,500 | 60,625 | 101,917 | 128,924 |
+| **Compute assumptions (GW of nameplate compute)** | | | | | |
+| Nameplate Compute Added in Year (2027-29 are inputs) | 0.5 | 1.7 | 5.5 | 4.0 | 4.0 |
+| Nameplate Compute, Year End (GW) | 0.8 | 2.5 | 8.0 | 12.0 | 16.0 |
+| **Forecast - Compute (cloud, Grok, X subscriptions, API)** | | | | | |
+| Revenue per Avg GW (\$M/GW/yr) - 2026 is Q4 annualized | \$2,467 | \$19,589 | \$17,630 | \$15,867 | \$14,280 |
+| Compute Revenue (\$M) | \$1,357 | \$19,367 | \$92,556 | \$158,667 | \$199,921 |
+| Memo: Fees under Disclosed Contracts, if Not Terminated (\$M) | | | \$41,160 | \$41,160 | \$26,890 |
+| **Forecast - Cursor** | | | | | |
+| Cursor Revenue Growth (Y/Y) | | | 40% | 40% | 40% |
+| Cursor Revenue (\$M) - 2027 grows from Q4 2026 annualized | \$0 | \$1,773 | \$6,526 | \$9,136 | \$12,791 |
+| **Forecast - Advertising (X)** | | | | | |
+| Advertising Revenue Growth (Y/Y) | | 1% | 5% | 5% | 5% |
+| Advertising Revenue (\$M) | \$1,844 | \$1,867 | \$1,960 | \$2,058 | \$2,161 |
+| **Total SI** | | | | | |
+| **Total Revenue (\$M)** | **\$3,201** | **\$23,007** | **\$101,042** | **\$169,862** | **\$214,873** |
+| Operating Margin (2025-26 reported/est., then input) | 32.0% | 63.0% | 60.0% | 60.0% | 60.0% |
+| Operating Costs (\$M) | \$2,178 | \$8,507 | \$40,417 | \$67,945 | \$85,949 |
+| **Operating Profit (\$M)** | **\$1,023** | **\$14,500** | **\$60,625** | **\$101,917** | **\$128,924** |
+
+In this table and the segment tables that follow, the operating margin and operating profit are before R&D and SG&A.
 
 ![SpaceX SI AI compute revenue forecast 2025 to 2029 from the Excel model](images/si-ai-compute-forecast.jpg)
 
@@ -441,13 +456,21 @@ The January 2026 version of this article, written before SpaceX reported any res
 
 SpaceX now reports these figures in its Connectivity segment. For 2025, reported Connectivity revenue was \$11,387M, of which \$7,208M came from consumers and \$4,179M from enterprise and government customers (including Starlink Mobile). The table below shows the reported results and the author’s estimate for the fourth quarter of 2026 (SpaceX IPO prospectus, Q2 and Q3 2026 earnings releases, and Q3 2026 Form 10-Q).
 
-| \$M, except where noted | FY 2025 | Q1 2026 | Q2 2026 | Q3 2026 | Q4 2026 Est. | FY 2026 Est. |
+| Reported results - Connectivity segment (\$M) | FY 2025 (actual) | Q1 2026 (actual) | Q2 2026 (actual) | Q3 2026 (actual) | Q4 2026 Est. (forecast) | FY 2026 Est. (forecast) |
 |---|---|---|---|---|---|---|
-| Consumer subscribers, period end (M) | 8.9 | 10.3 | 12.0 | 13.6 | 14.6 | 14.6 |
-| Consumer ARPU (\$ per month) | 81 | 66 | 66 | 69 | 69 | |
-| Consumer revenues | 7,208 | 2,148 | 2,485 | 3,121 | 3,119 | 10,873 |
-| Enterprise & government revenues, incl. Mobile | 4,179 | 1,109 | 1,806 | 2,127 | 2,233 | 7,275 |
-| Connectivity revenues | 11,387 | 3,257 | 4,291 | 5,248 | 5,352 | 18,148 |
+| Starlink Consumer Subscribers, Period End (M) | 8.9 | 10.3 | 12.0 | 13.6 | 14.6 | 14.6 |
+| Starlink Consumer ARPU, as Reported (\$/month) | \$81 | \$66 | \$66 | \$69 | \$69 | |
+| Consumer Revenues (\$M) | \$7,208 | \$2,148 | \$2,485 | \$3,121 | \$3,119 | \$10,873 |
+| Consumer Revenue per Avg Subscriber (\$/month, incl. kits) | \$90.3 | \$74.6 | \$74.3 | \$81.3 | \$73.7 | \$77.1 |
+| Enterprise & Government Revenues, incl. Mobile (\$M) | \$4,179 | \$1,109 | \$1,806 | \$2,127 | \$2,233 | \$7,275 |
+| Enterprise & Government Growth vs. Prior Quarter | | | 63% | 18% | 5% | |
+| **Connectivity Revenues (\$M)** | **\$11,387** | **\$3,257** | **\$4,291** | **\$5,248** | **\$5,352** | **\$18,148** |
+| Cost of Revenue (\$M) | \$5,921 | \$1,651 | \$2,060 | \$2,368 | \$2,415 | \$8,494 |
+| Gross Margin (before R&D, SG&A) | 48.0% | 49.3% | 52.0% | 54.9% | 54.9% | 53.2% |
+| Income from Operations (\$M) | \$4,423 | \$1,188 | \$1,656 | \$2,367 | | |
+| Segment Adjusted EBITDA (\$M) | \$7,168 | \$2,087 | \$2,597 | \$3,499 | | |
+| Capital Expenditures (\$M) | \$4,178 | \$1,332 | \$1,367 | \$1,543 | | |
+| Memo: Consumer Subscribers at Dec 31, 2024 (M) | 4.4 | | | | | |
 
 ![Starlink Connectivity segment reported results 2025 and 2026 from the Excel model](images/starlink-reported-results.jpg)
 
@@ -501,14 +524,20 @@ For the forecast, the model no longer builds this segment from ship and aircraft
 
 Starlink appears to be a strong cash generator. The model uses a margin before R&D and SG&A of 55% in 2027, in line with the 54.9% SpaceX reported for the Connectivity segment in the third quarter of 2026, rising to 58% in 2028 and 60% in 2029. Goldman Sachs also projects rising margins, with the segment’s operating margin going from 38.8% in 2025 to 54.1% in 2031 ([Goldman Sachs, as reported by Bitget News](https://www.bitget.com/news/detail/12560605493741)), which is very close to the author’s starting 55%. Under these assumptions, Starlink revenues (excluding Starlink Mobile) are projected at \$24.3 billion in 2027, \$33.4 billion in 2028, and \$45.3 billion in 2029.
 
-| \$M | 2025 (reported) | 2026 Est. | 2027 | 2028 | 2029 |
+| | 2025 | 2026 | 2027 | 2028 | 2029 |
 |---|---|---|---|---|---|
-| Consumer subscribers, year end (M) | 8.9 | 14.6 | 21.2 | 29.6 | 40.9 |
-| Consumer revenue | 7,208 | 10,873 | 16,123 | 22,728 | 31,455 |
-| Enterprise & government revenue, excl. Mobile | 3,547 | 6,303 | 8,194 | 10,653 | 13,848 |
-| Total Starlink revenue | 10,755 | 17,176 | 24,317 | 33,381 | 45,304 |
-| Margin before R&D and SG&A | 48.0% | 53.2% | 55.0% | 58.0% | 60.0% |
-| Profit before R&D and SG&A | 5,163 | 9,137 | 13,374 | 19,361 | 27,182 |
+| **Forecast - Consumer (Starlink subscribers)** | | | | | |
+| Consumer Subscribers, Year End (M) | 8.9 | 14.6 | 21.2 | 29.6 | 40.9 |
+| Consumer Average Subscription Price (\$/month; 2026 = Q3 reported) | \$81 | \$69 | \$69 | \$69 | \$69 |
+| Consumer Revenue (\$M, service + one-time kits) | \$7,208 | \$10,873 | \$16,123 | \$22,728 | \$31,455 |
+| **Forecast - Enterprise & Government (ex. Mobile)** | | | | | |
+| Enterprise & Gov. Revenue Growth (Y/Y) | | 78% | 30% | 30% | 30% |
+| Enterprise & Gov. Revenue excl. Starlink Mobile (\$M) | \$3,547 | \$6,303 | \$8,194 | \$10,653 | \$13,848 |
+| **Total Starlink (excl. Starlink Mobile)** | | | | | |
+| **Total Revenue (\$M)** | **\$10,755** | **\$17,176** | **\$24,317** | **\$33,381** | **\$45,304** |
+| Operating Margin (2025-26 reported/est., then input) | 48.0% | 53.2% | 55.0% | 58.0% | 60.0% |
+| Operating Costs (\$M) | \$5,592 | \$8,039 | \$10,943 | \$14,020 | \$18,122 |
+| **Operating Profit (\$M)** | **\$5,163** | **\$9,137** | **\$13,374** | **\$19,361** | **\$27,182** |
 
 ![Starlink revenue forecast 2025 to 2029 from the Excel model](images/starlink-forecast.jpg)
 
@@ -559,6 +588,14 @@ SpaceX now discloses some of these figures. As of March 31, 2026 it partnered wi
 Shifting to the valuation, in January 2026 the author estimated for scale that 8 million subscribers at \$24 per year would generate approximately \$192M in annual revenue, while 100 million subscribers would generate roughly \$2.4B, and expected 2027 revenue of less than \$5 million. Reported results are already far larger than that: about \$632M in 2025. SpaceX reports Starlink Mobile inside its enterprise and government revenue and does not publish it every quarter, so the 2026 figure of \$972M is the author's estimate, built from the \$85M increase SpaceX reported for the first quarter of 2026 (SpaceX IPO prospectus).
 
 For the forecast, the model multiplies the device counts in Section 5.2 by \$85 per device per year. This gives Starlink Mobile revenue of approximately \$1.4B in 2027, \$2.0B in 2028, and \$3.0B in 2029. The margin before R&D and SG&A is not disclosed for this business, so it is set equal to Starlink's 2027 margin of 55%, giving a profit before R&D and SG&A of approximately \$0.8B in 2027, \$1.1B in 2028, and \$1.6B in 2029. Even at these levels, this revenue stream remains small in comparison with Starlink’s core internet service revenues of \$45.3B in 2029 (Section 4.9).
+
+| Forecast - Starlink Mobile | 2025 | 2026 | 2027 | 2028 | 2029 |
+|---|---|---|---|---|---|
+| Number of Devices Served (M) | 7.4 | 11.4 | 16.5 | 23.9 | 34.7 |
+| **Total Revenue (\$M)** | **\$632** | **\$972** | **\$1,409** | **\$2,044** | **\$2,963** |
+| Operating Margin (2025-26 segment actual/est., then input) | 48.0% | 53.2% | 55.0% | 55.0% | 55.0% |
+| Operating Costs (\$M) | \$329 | \$455 | \$634 | \$920 | \$1,333 |
+| **Operating Profit (\$M)** | **\$303** | **\$517** | **\$775** | **\$1,124** | **\$1,630** |
 
 ![Starlink Mobile telecom revenue forecast 2025 to 2029 from the Excel model](images/telecom-starlink-mobile-forecast.jpg)
 
@@ -619,14 +656,22 @@ Accordingly, this author assumes the hybrid system costs 50% of what an existing
 
 The author assumes very small user growth in 2028, as the service launches late in the year, and that by 2029 SpaceX has the system figured out. In this author's view, SpaceX will probably allow unlimited data, text, and calls to make the plan more attractive, and at \$30 per month the price difference against the national carriers is substantial. The author therefore assumes U.S. subscribers grow to 1 million by the end of 2029, starting in the Midwest. The model uses 20,000 subscribers at the end of 2028 and 1,000,000 at the end of 2029, at \$30 per month, with three months of service in 2028.
 
-| | 2027 | 2028 | 2029 |
-|---|---|---|---|
-| Hybrid U.S. subscribers, year end | 0 | 20,000 | 1,000,000 |
-| Price per line (\$ per month) | | 30 | 30 |
-| Hybrid revenue (\$M) | 0 | 0.9 | 183.6 |
-| Network cost per line (\$ per month) | | 12.70 | 12.70 |
-| Margin before R&D and SG&A | | 57.7% | 57.7% |
-| Profit before R&D and SG&A (\$M) | 0 | 0.5 | 105.8 |
+| | 2025 | 2026 | 2027 | 2028 | 2029 |
+|---|---|---|---|---|---|
+| **Forecast - Hybrid cell phone service** | | | | | |
+| **Number of U.S. Subscribers, Year End (#)** | 0 | 0 | 0 | 20,000 | 1,000,000 |
+| Average Subscribers while in Service (#) | | 0 | 0 | 10,000 | 510,000 |
+| Months of Service in Year | 0 | 0 | 0 | 3 | 12 |
+| **Hybrid Revenue (\$M)** | **\$0** | **\$0** | **\$0** | **\$1** | **\$184** |
+| Operating Margin (input) | | | | 57.7% | 57.7% |
+| Operating Costs (\$M) | \$0 | \$0 | \$0 | \$0 | \$78 |
+| **Operating Profit (\$M)** | **\$0** | **\$0** | **\$0** | **\$1** | **\$106** |
+| **Total Telecom (Starlink Mobile + Hybrid)** | | | | | |
+| **Total Revenue (\$M)** | **\$632** | **\$972** | **\$1,409** | **\$2,045** | **\$3,147** |
+| **Operating Profit (\$M)** | **\$303** | **\$517** | **\$775** | **\$1,125** | **\$1,736** |
+| Blended Operating Margin | 48.0% | 53.2% | 55.0% | 55.0% | 55.2% |
+
+The hybrid service is priced at \$30 per line per month with a network cost of \$12.70 per line per month (Section 5.8).
 
 ![SpaceX hybrid cell phone service forecast 2028 and 2029 from the Excel model](images/telecom-hybrid-forecast.jpg)
 
@@ -676,6 +721,16 @@ To date, SpaceX has not published a price for a Starship launch, and the prospec
 
 This model therefore prices Starship per metric ton at 30% less than Falcon in 2027 and 35% less in 2028 and 2029. Against the Falcon price of about \$3.2M per ton at full capacity, that is about \$2.2M per ton on Starship in 2027 and \$2.05M per ton in 2028 and 2029. At 125 metric tons per paid launch, the midpoint of the author’s 100 to 150 metric tons, a Starship customer launch is priced at approximately \$277M in 2027 and \$257M in 2028 and 2029. Against a cost to SpaceX of \$30M per launch, that is a margin of approximately 89% in 2027, more than enough to fund ongoing R&D spending to increase the number of launch pads and Starships, allowing for launches from multiple locations concurrently.
 
+| Starship pricing assumptions | 2027 | 2028 | 2029 |
+|---|---|---|---|
+| Falcon Price per Metric Ton at Full 23 t Load (\$M) | \$3.16 | \$3.16 | \$3.16 |
+| Starship Discount to Falcon Price per Ton (input) | 30% | 35% | 35% |
+| Starship Price per Metric Ton (\$M) | \$2.21 | \$2.05 | \$2.05 |
+| Starship Payload per Customer Launch (metric tons, input) | 125 | 125 | 125 |
+| Starship Price per Customer Launch (\$M) | \$276.6 | \$256.8 | \$256.8 |
+| Starship Cost per Launch, Fully Reusable (\$M, input) | \$30 | \$30 | \$30 |
+| Starship Operating Margin | 89.2% | 88.3% | 88.3% |
+
 ![Starship launch pricing assumptions 2027 to 2029 from the Excel model](images/launch-starship-pricing.jpg)
 
 Excel model, Space Launch 2025-2029 sheet: Starship pricing assumptions
@@ -708,18 +763,28 @@ Combined launch services revenue is approximately \$8.0B in 2027, \$11.2B in 202
 
 By 2029, launch services revenue is about 3.7 times the 2026 level, as Starship’s larger payloads and lower price per ton stimulate incremental demand.
 
-| | 2025 | 2026 Est. | 2027 | 2028 | 2029 |
+| | 2025 | 2026 | 2027 | 2028 | 2029 |
 |---|---|---|---|---|---|
-| Falcon customer launches | 43 | 40 | 40 | 20 | 10 |
-| Starship customer launches | 0 | 0 | 12 | 30 | 55 |
-| Starship price per metric ton (\$M) | | | 2.21 | 2.05 | 2.05 |
-| Starship price per customer launch (\$M) | | | 277 | 257 | 257 |
-| Falcon launch revenue (\$M) | 2,576 | 2,908 | 2,908 | 1,454 | 727 |
-| Starship launch revenue (\$M) | 0 | 0 | 3,319 | 7,705 | 14,125 |
-| Launch & Development revenue (\$M) | 1,510 | 1,653 | 1,819 | 2,001 | 2,201 |
-| Total launch services revenue (\$M) | 4,086 | 4,561 | 8,046 | 11,159 | 17,053 |
-| Margin before R&D and SG&A | 66.9% | 68.8% | 77.3% | 82.3% | 85.0% |
-| Profit before R&D and SG&A (\$M) | 2,734 | 3,137 | 6,220 | 9,188 | 14,495 |
+| **Customer launch assumptions (# of launches)** | | | | | |
+| Falcon Customer Launches (2027-29 are inputs) | 43 | 40 | 40 | 20 | 10 |
+| Starship Customer Launches (input) | 0 | 0 | 12 | 30 | 55 |
+| **Forecast - Falcon customer launches** | | | | | |
+| Launch Services Revenue (\$M) | \$2,576 | \$2,908 | \$2,908 | \$1,454 | \$727 |
+| Operating Costs (\$M) | \$852 | \$908 | \$901 | \$451 | \$225 |
+| Operating Profit (\$M) | \$1,724 | \$2,000 | \$2,007 | \$1,003 | \$502 |
+| **Forecast - Starship customer launches** | | | | | |
+| Revenue (\$M) | \$0 | \$0 | \$3,319 | \$7,705 | \$14,125 |
+| Operating Costs (\$M) | \$0 | \$0 | \$360 | \$900 | \$1,650 |
+| Operating Profit (\$M) | \$0 | \$0 | \$2,959 | \$6,805 | \$12,475 |
+| **Forecast - Launch & Development (gov. contracts)** | | | | | |
+| Revenue (\$M) | \$1,510 | \$1,653 | \$1,819 | \$2,001 | \$2,201 |
+| Operating Costs (\$M) | \$500 | \$516 | \$564 | \$620 | \$682 |
+| Operating Profit (\$M) | \$1,010 | \$1,137 | \$1,255 | \$1,380 | \$1,518 |
+| **Total Space Launch** | | | | | |
+| **Total Revenue (\$M)** | **\$4,086** | **\$4,561** | **\$8,046** | **\$11,159** | **\$17,053** |
+| Operating Costs (\$M) | \$1,352 | \$1,424 | \$1,825 | \$1,971 | \$2,558 |
+| Blended Operating Margin | 66.9% | 68.8% | 77.3% | 82.3% | 85.0% |
+| **Operating Profit (\$M)** | **\$2,734** | **\$3,137** | **\$6,220** | **\$9,188** | **\$14,495** |
 
 ![SpaceX launch services revenue forecast 2025 to 2029 from the Excel model](images/launch-forecast.jpg)
 
