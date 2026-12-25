@@ -1,6 +1,6 @@
 ![SpaceX Valuation Model Unbiased Analysis Brian Scott Glassman](images/hero.webp)
 
-# SpaceX-Valuation-Model-Unbiased
+# SpaceX Revenue and Stock Forecast, 2027 to 2029: An Unbiased Valuation Model
 
 ## Updated for 2027
 
