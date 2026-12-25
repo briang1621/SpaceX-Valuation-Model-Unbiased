@@ -51,8 +51,7 @@ A Clear Revenue, Profit, and Stock Price Forecast Model for Financial Analysts, 
 
 **Section 1: SpaceX’s Revenue Forecast Results**\
 1.1 SpaceX Revenue and Profit Forecast Tables, 2026 to 2029\
-1.2 How the Price-to-Earnings Multiple Is Chosen\
-1.3 SpaceX Enterprise Value and Stock Price, 2027 to 2029
+1.2 SpaceX Enterprise Value and Stock Price, 2027 to 2029
 
 **Section 2: Revenues from AI Compute (SpaceX's SI Segment)**\
 2.1 Global Demand for AI Compute\
@@ -174,15 +173,7 @@ SpaceX Revenue and Profit Projections: 2026 to 2029
 
 Excel model, Stock Price 2026-2029 sheet: annual forecast from segment revenue down to net income
 
-### **1.2 How the Price-to-Earnings Multiple Is Chosen**
-
-The January 2026 valuation for SpaceX was based on a 2027 revenue multiple approach, using a selected multiple of 25x. This multiple was informed by large IPOs of high-growth, comparable technology companies, including Anduril Industries at 30.5x, Cloudflare at 27.6x, CrowdStrike at 20.6x, and Slack Technologies at 21.0x revenue multiples at IPO, with an average multiple of approximately 24.9x. That approach suited a private company with no reported profit. SpaceX has since listed on Nasdaq under the symbol SPCX at an initial public offering price of \$135.00 per share (SpaceX IPO prospectus) and reported net income of \$4,404M in the third quarter of 2026 (SpaceX Q3 2026 Form 10-Q), so this version values the company on its earnings, using a price-to-earnings (P/E) multiple.
-
-The author still uses 2027 as the base year, because valuing a high-growth company on its next full year of earnings is the standard convention, balancing near-term visibility with growth trajectory while remaining within the credible forecasting window institutional investors accept. The 2027 P/E is not an assumption: it is today's market capitalization divided by this model's 2027 net income, which is 68.6x.
-
-For 2028 and 2029 the P/E is the author's input, and it is set lower each year because a P/E falls as a company's growth slows. In this model net income grows 97% in 2028 and 43% in 2029. The author applies a P/E of 50 to 2028 net income. For 2029 the author applies 44.4, which is the forward P/E of 40.4 that NVIDIA traded at when it earned a similar profit, plus a 10% premium (Stock Price 2026-2029 sheet of the workbook). Both inputs can be changed in the workbook, and Section 1.3 shows the 2029 share price at P/Es from 30 to 68.6.
-
-### **1.3 SpaceX Enterprise Value and Stock Price, 2027 to 2029**
+### **1.2 SpaceX Enterprise Value and Stock Price, 2027 to 2029**
 
 Moving on to the estimated enterprise value and stock price, the calculation has three steps for each year. First, market capitalization is that year's net income multiplied by the P/E. Second, the share price is the market capitalization divided by the shares outstanding. Third, enterprise value is the market capitalization less net cash. SpaceX held \$89.9B of cash and marketable securities against \$38.8B of debt and finance leases at September 30, 2026, for net cash of approximately \$51.0B (SpaceX Q3 2026 Form 10-Q). The workbook does not forecast a balance sheet, so it holds net cash at that level in all three years.
 
