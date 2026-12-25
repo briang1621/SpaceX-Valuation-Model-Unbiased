@@ -2,7 +2,7 @@
 
 # SpaceX-Valuation-Model-Unbiased
 
-## Overview of the Excel Model
+## Executive overview
 
 This repository contains an Excel-based valuation model for SpaceX built from the ground up by modeling revenues and direct operating costs across four major engines of the business: AI compute (the SI segment), Starlink broadband, cell phone telecom services enabled by Starlink, and SpaceX launch operations. The author provides an accompanying 40-page article that explains the key assumptions and drivers of SpaceX revenue and profitability in a way that is compatible with financial analysis and easy to understand.
 
