@@ -2,43 +2,37 @@
 
 # SpaceX-Valuation-Model-Unbiased
 
-## Executive overview
+## Updated for 2027
 
-This repository contains an Excel-based valuation model for SpaceX built from the ground up by modeling revenues and direct operating costs across four major engines of the business: AI compute (the SI segment), Starlink broadband, cell phone telecom services enabled by Starlink, and SpaceX launch operations. The author provides an accompanying 40-page article that explains the key assumptions and drivers of SpaceX revenue and profitability in a way that is compatible with financial analysis and easy to understand.
+Fully revised on December 25, 2026.
 
-The model forecasts each operation for 2027, 2028, and 2029 and adds them up to net income of \$30.7B in 2027, \$60.6B in 2028, and \$86.4B in 2029. Applying a price-to-earnings (P/E) multiple to that net income gives a share price of approximately \$222 in 2028 and \$280 in 2029, against \$155.15 today, which is growth of 43% and 80%. At today's share price, SpaceX trades at a forward P/E of 68.6 on 2027 earnings, 34.8 on 2028 earnings, and 24.4 on 2029 earnings.
+## **Executive Summary**
 
-The AI compute revenue model is driven by two inputs: the gigawatts (GW) of nameplate compute SpaceX has installed in its data centers, and the revenue it collects per GW per year. The model adds 5.5 GW in 2027 and 4 GW a year in 2028 and 2029, and lowers revenue per GW by 10% a year. Cursor and advertising on X complete the segment. AI compute is approximately 75% of SpaceX's revenue in the model in 2027.
+This article presents a transparent revenue, profit, and valuation forecast for SpaceX for 2027, 2028, and 2029, in a single forecast case built up from each major revenue line. The table below is the result: total revenue by year, the forecasted market capitalization, and the associated stock price.
 
-The Starlink revenue model is driven primarily by three inputs: subscriber count, subscriber growth rate, and the average subscription price paid by customers, plus about \$200 of one-time Starlink Kit revenue for each new subscriber. These assumptions flow through to estimate consumer broadband revenue, which is approximately 66% of Starlink's revenue in the model in 2027. The remaining 34% comes from enterprise and government customers, including maritime and aircraft connectivity, which the model grows 30% a year from the estimated 2026 level through 2029.
+| | 2026 Est. | 2027 | 2028 | 2029 |
+|---|---|---|---|---|
+| Total revenue (\$B) | \$45.7 | \$134.8 | \$216.4 | \$280.4 |
+| Net income (\$B) | | \$30.7 | \$60.6 | \$86.4 |
+| P/E applied to net income | | 68.6x (today's) | 50.0x | 44.4x |
+| **Market capitalization (\$ trillion)** | | **\$2.11 (today)** | **\$3.03** | **\$3.84** |
+| **Stock price (\$)** | | **\$155.15 (today)** | **\$222** | **\$280** |
+| Change vs. today's stock price | | | 43% | 80% |
 
-For SpaceX space launch operations, the revenue model centers on the number of paid customer launches and the price per launch. A key metric is the price per metric ton delivered to low Earth orbit, and Starship is modeled as a step change that reduces SpaceX's own cost per ton by roughly 75% compared with the existing Falcon 9 launch system, while the price charged to customers per ton is set 30% to 35% below Falcon's. Paid Falcon launches fall from 40 in 2027 to 10 in 2029, and paid Starship launches rise from 12 in 2027 to 55 in 2029.
+SpaceX Revenue, Market Capitalization, and Stock Price Forecast: 2027 to 2029
 
-The telecom services segment is modeled as an additional growth layer enabled by Starlink's direct-to-cell capabilities, with revenue determined by the number of devices served and the average revenue per device, plus a small hybrid cell phone service that SpaceX is assumed to launch under its own name in late 2028. This revenue stream is minor relative to Starlink broadband, at approximately 1% of total revenue.
+The main points of the forecast and of each section are:
 
-Finally, potential future businesses such as space mining and Moon and Mars missions are argued to be non-viable in the accompanying article and are therefore not included in this valuation model. AI data centers on the ground are no longer speculative and are now the largest segment in the model (Section 2). AI compute placed in orbit is discussed in Section 2.12 and is not included; see the article for additional detail.
+- **Stock price and market capitalization (Section 1).** At the December 24, 2026 closing price of \$155.15 per share, SpaceX has a market capitalization of approximately \$2.11 trillion, which is 68.6 times this model's 2027 net income of \$30.7B. Pricing 2028 net income of \$60.6B at a P/E of 50 gives a market capitalization of approximately \$3.03 trillion and a stock price of approximately \$222. Pricing 2029 net income of \$86.4B at a P/E of 44.4 gives a market capitalization of approximately \$3.84 trillion and a stock price of approximately \$280, which is 80% above today's price.
+- **Revenue and profit (Section 1).** Total revenue is projected at approximately \$134.8B in 2027, \$216.4B in 2028, and \$280.4B in 2029, up from an estimated \$45.7B in 2026 and a reported \$18.7B in 2025 (SpaceX IPO prospectus). After R&D, SG&A, and a 21% tax, net income is approximately \$30.7B in 2027, \$60.6B in 2028, and \$86.4B in 2029.
+- **AI compute, SpaceX's SI segment (Section 2).** AI compute is now the primary value driver, at about three quarters of total revenue. SpaceX began renting the compute in its data centers to other AI companies in the second quarter of 2026 (SpaceX Q3 2026 Form 10-Q). SI revenue is projected to scale from an estimated \$23.0B in 2026 to approximately \$101.0B in 2027, \$169.9B in 2028, and \$214.9B in 2029. This is driven by installed compute growing from 2.5 GW at the end of 2026 to 8 GW at the end of 2027 and 16 GW at the end of 2029, with the revenue collected per GW falling 10% a year.
+- **Starlink internet services (Section 3).** Starlink is the second largest segment. Revenue is projected to scale from an estimated \$17.2B in 2026 to approximately \$24.3B in 2027, \$33.4B in 2028, and \$45.3B in 2029. This is driven by consumer subscribers growing from an estimated 14.6 million at the end of 2026 to 40.9 million at the end of 2029, expanded country-level regulatory approvals, and increasing satellite bandwidth capacity, with the average subscription price held at the reported \$69 per month.
+- **Telecom services via Starlink (Section 4).** Telecom revenue grows from approximately \$1.4B in 2027 to \$3.1B in 2029, including a hybrid cell phone service assumed to launch in late 2028. This segment remains relatively small, at approximately 1% of projected revenue.
+- **Launch services (Section 5).** The Starship platform dramatically lowers the cost to orbit for payloads. Launch revenue is forecast to grow from a reported \$4.1B in 2025 and an estimated \$4.6B in 2026 to approximately \$8.0B in 2027, \$11.2B in 2028, and \$17.1B in 2029, as paid Starship launches rise from 12 in 2027 to 55 in 2029.
+- **Speculative revenue streams (Section 6).** Lunar missions, Mars exploration, space mining, and AI compute placed in orbit are discussed, but they remain too speculative to include in a disciplined valuation today.
+- **About the model (Section 7).** All revenue assumptions, operating cost estimates, and valuation calculations are fully documented and available in the accompanying Excel financial model. The January 2026 version of this article estimated an enterprise value of \$500B to \$700B for the IPO without the AI compute business.
 
-## Limited License
-
-This SpaceX Valuation Model herein is provided free of charge under a custom license by Brian Scott Glassman.
-
-You may:
-- Use the model for personal, academic, research, or internal business purposes.
-- Use the model within financial institutions, including for client-facing analysis.
-- Modify the model for internal use or for free distribution to clients.
-
-You may not:
-- Sell, resell, license, or sublicense the model.
-- Sell, resell, license, or sublicense modified or derivative versions.
-- Charge any fee for access to the model or its derivatives.
-- Include the model or derivatives in any paid product, service, or subscription.
-
-Important conditions:
-- Any distribution to clients must be free of charge.
-- Attribution must be retained and displayed first, clearly, and obviously and say:  
-  "Original model created by Dr. Brian Scott Glassman"
-
-See the full license text in the [LICENSE](LICENSE.md) file for complete terms and conditions.
+Taken together, the analysis positions SpaceX as a company with credible near term revenue visibility, unusually strong long term optionality, and a valuation grounded in clear, auditable financial assumptions rather than narrative driven speculation.
 
 ----
 # **SpaceX Valuation Model: Forecasting Enterprise Value and Stock Price, 2027 to 2029**
@@ -108,35 +102,8 @@ A Clear Revenue, Profit, and Stock Price Forecast Model for Financial Analysts, 
 7.5 Summary of the SpaceX Valuation Model\
 7.6 Expertise of the Author: Dr. Brian Scott Glassman
 
-**About the Author Dr. Brian Scott Glassman**
-
-## **Executive Summary**
-
-This article presents a transparent revenue, profit, and valuation forecast for SpaceX for 2027, 2028, and 2029, in a single forecast case built up from each major revenue line. The table below is the result: total revenue by year, the forecasted market capitalization, and the associated stock price.
-
-| | 2026 Est. | 2027 | 2028 | 2029 |
-|---|---|---|---|---|
-| Total revenue (\$B) | \$45.7 | \$134.8 | \$216.4 | \$280.4 |
-| Net income (\$B) | | \$30.7 | \$60.6 | \$86.4 |
-| P/E applied to net income | | 68.6x (today's) | 50.0x | 44.4x |
-| **Market capitalization (\$ trillion)** | | **\$2.11 (today)** | **\$3.03** | **\$3.84** |
-| **Stock price (\$)** | | **\$155.15 (today)** | **\$222** | **\$280** |
-| Change vs. today's stock price | | | 43% | 80% |
-
-SpaceX Revenue, Market Capitalization, and Stock Price Forecast: 2027 to 2029
-
-The main points of the forecast and of each section are:
-
-- **Stock price and market capitalization (Section 1).** At the December 24, 2026 closing price of \$155.15 per share, SpaceX has a market capitalization of approximately \$2.11 trillion, which is 68.6 times this model's 2027 net income of \$30.7B. Pricing 2028 net income of \$60.6B at a P/E of 50 gives a market capitalization of approximately \$3.03 trillion and a stock price of approximately \$222. Pricing 2029 net income of \$86.4B at a P/E of 44.4 gives a market capitalization of approximately \$3.84 trillion and a stock price of approximately \$280, which is 80% above today's price.
-- **Revenue and profit (Section 1).** Total revenue is projected at approximately \$134.8B in 2027, \$216.4B in 2028, and \$280.4B in 2029, up from an estimated \$45.7B in 2026 and a reported \$18.7B in 2025 (SpaceX IPO prospectus). After R&D, SG&A, and a 21% tax, net income is approximately \$30.7B in 2027, \$60.6B in 2028, and \$86.4B in 2029.
-- **AI compute, SpaceX's SI segment (Section 2).** AI compute is now the primary value driver, at about three quarters of total revenue. SpaceX began renting the compute in its data centers to other AI companies in the second quarter of 2026 (SpaceX Q3 2026 Form 10-Q). SI revenue is projected to scale from an estimated \$23.0B in 2026 to approximately \$101.0B in 2027, \$169.9B in 2028, and \$214.9B in 2029. This is driven by installed compute growing from 2.5 GW at the end of 2026 to 8 GW at the end of 2027 and 16 GW at the end of 2029, with the revenue collected per GW falling 10% a year.
-- **Starlink internet services (Section 3).** Starlink is the second largest segment. Revenue is projected to scale from an estimated \$17.2B in 2026 to approximately \$24.3B in 2027, \$33.4B in 2028, and \$45.3B in 2029. This is driven by consumer subscribers growing from an estimated 14.6 million at the end of 2026 to 40.9 million at the end of 2029, expanded country-level regulatory approvals, and increasing satellite bandwidth capacity, with the average subscription price held at the reported \$69 per month.
-- **Telecom services via Starlink (Section 4).** Telecom revenue grows from approximately \$1.4B in 2027 to \$3.1B in 2029, including a hybrid cell phone service assumed to launch in late 2028. This segment remains relatively small, at approximately 1% of projected revenue.
-- **Launch services (Section 5).** The Starship platform dramatically lowers the cost to orbit for payloads. Launch revenue is forecast to grow from a reported \$4.1B in 2025 and an estimated \$4.6B in 2026 to approximately \$8.0B in 2027, \$11.2B in 2028, and \$17.1B in 2029, as paid Starship launches rise from 12 in 2027 to 55 in 2029.
-- **Speculative revenue streams (Section 6).** Lunar missions, Mars exploration, space mining, and AI compute placed in orbit are discussed, but they remain too speculative to include in a disciplined valuation today.
-- **About the model (Section 7).** All revenue assumptions, operating cost estimates, and valuation calculations are fully documented and available in the accompanying Excel financial model. The January 2026 version of this article estimated an enterprise value of \$500B to \$700B for the IPO without the AI compute business.
-
-Taken together, the analysis positions SpaceX as a company with credible near term revenue visibility, unusually strong long term optionality, and a valuation grounded in clear, auditable financial assumptions rather than narrative driven speculation.
+**About the Author Dr. Brian Scott Glassman**\
+**Limited License**
 
 ## **1. SpaceX’s Revenue Forecast Results**
 
@@ -217,25 +184,6 @@ SpaceX Enterprise Value: 2027 to 2029
 ![SpaceX enterprise value 2027 to 2029 from the Excel model](images/stock-price-enterprise-value.jpg)
 
 Excel model, Stock Price 2026-2029 sheet: enterprise value
-
-The result depends heavily on the P/E the market pays in 2029. The table below changes only that P/E, and the 2029 share price ranges from approximately \$189 at a P/E of 30 to \$432 if today's 68.6 still holds. Again, the author does not believe that today's P/E will hold through 2029, given the inherent risks of space operations, risks associated with the CEO’s public image, the market’s limited experience valuing space-based operations companies, and the dependence of this forecast on AI compute: SI is approximately 75% of 2027 revenue in this model, a single SI customer accounted for 34.5% of all SpaceX revenue in the third quarter of 2026, and SpaceX's cloud contracts can typically be terminated by either party on 90 days' notice (SpaceX Q3 2026 Form 10-Q).
-
-| Sensitivity: 2029 share price at different P/Es | 2029 Share Price (\$) | Change vs. Today | Amount Invested Becomes (\$) |
-|---|---|---|---|
-| 30.0x | \$189 | 22% | \$121,805 |
-| 40.0x | \$252 | 62% | \$162,407 |
-| 44.4x | \$280 | 80% | \$180,272 |
-| 50.0x | \$315 | 103% | \$203,009 |
-| 60.0x | \$378 | 144% | \$243,611 |
-| 68.6x | \$432 | 178% | \$278,480 |
-
-The amount invested is \$100,000 at today's price. 44.4x is the P/E used in this model and 68.6x is today's P/E.
-
-SpaceX 2029 Share Price at Different Price-to-Earnings Multiples
-
-![SpaceX 2029 share price sensitivity to the P/E multiple from the Excel model](images/stock-price-sensitivity.jpg)
-
-Excel model, Stock Price 2026-2029 sheet: 2029 share price sensitivity to the P/E
 
 ## **2. Revenues from AI Compute (SpaceX's SI Segment)**
 
@@ -814,3 +762,25 @@ I have been following SpaceX operations fervently for 15 years. As a trained sen
 The author is a fan of space operations and closely follows developments at SpaceX and other space companies. He holds a Ph.D. in Product Innovation from Purdue and three engineering degrees. He currently specializes in AI strategy and software, and is the Senior Advisor for AI and Innovation to the New York Republican State Committee.
 
 He can be contacted on [LinkedIn](https://www.linkedin.com/in/drbrianglassman/), and his written work can be viewed on his personal website, [https://DrBrianGlassman.com](https://DrBrianGlassman.com/).
+
+## Limited License
+
+This SpaceX Valuation Model herein is provided free of charge under a custom license by Brian Scott Glassman.
+
+You may:
+- Use the model for personal, academic, research, or internal business purposes.
+- Use the model within financial institutions, including for client-facing analysis.
+- Modify the model for internal use or for free distribution to clients.
+
+You may not:
+- Sell, resell, license, or sublicense the model.
+- Sell, resell, license, or sublicense modified or derivative versions.
+- Charge any fee for access to the model or its derivatives.
+- Include the model or derivatives in any paid product, service, or subscription.
+
+Important conditions:
+- Any distribution to clients must be free of charge.
+- Attribution must be retained and displayed first, clearly, and obviously and say:  
+  "Original model created by Dr. Brian Scott Glassman"
+
+See the full license text in the [LICENSE](LICENSE.md) file for complete terms and conditions.
